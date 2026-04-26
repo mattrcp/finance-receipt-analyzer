@@ -1,0 +1,11 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Packaged skill output
+*.skill
+
+# Python
+__pycache__/
+*.pyc
+.env
